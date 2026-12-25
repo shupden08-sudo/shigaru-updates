@@ -110,6 +110,17 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.9.1",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.9.1.xpi",
+          "update_hash": "sha256:f5403dae7a2b11780035c3d2ee269e9f99d34bded9b1f463ae871bf235ee45a0",
+          "notes": "Исправление модели Groq во встроенном ИИ-помощнике.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
