@@ -50,6 +50,16 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.5.1",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.5.1.xpi",
+          "notes": "Новый логотип Shigaru (полумесяц со светлячком), новая иконка браузера, единая строка поиска и чёткие иконки закладок.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
