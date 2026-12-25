@@ -100,6 +100,16 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.9.0",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.9.0.xpi",
+          "notes": "Встроенный облачный ИИ-помощник (Groq / OpenRouter / Gemini, 0% нагрузки на ПК) и портативный аниме-плеер с умным поиском по описанию (ИИ + Shikimori + Kodik).",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
