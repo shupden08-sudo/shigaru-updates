@@ -132,6 +132,17 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.9.3",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.9.3.xpi",
+          "update_hash": "sha256:6032b60c2172f4df7a90e1647b8efd3db8ca3635a7a03a4e2500a70a73a0f85c",
+          "notes": "Исправление обрезки reasoning-токенов Groq во встроенном ИИ-помощнике.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
