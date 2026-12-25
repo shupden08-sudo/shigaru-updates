@@ -20,6 +20,16 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.3.1",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.3.1.xpi",
+          "notes": "Мгновенная проверка обновлений через GitHub API без 5-минутного кэша",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
