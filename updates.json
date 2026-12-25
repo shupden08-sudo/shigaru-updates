@@ -70,6 +70,16 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.7.0",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.7.0.xpi",
+          "notes": "Интерактивный матерный попугай: сидит тихо, по клику выдаёт рандомный мат на 9 языках (RU/EN/UK/JA/ES/DE/FR/PL/IT) разными голосами, отключается в настройках.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
