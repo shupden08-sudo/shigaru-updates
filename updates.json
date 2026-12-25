@@ -143,6 +143,17 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.9.4",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.9.4.xpi",
+          "update_hash": "sha256:38f19910d6df5b2775e30d5f562edafebccf8aa0e84bb7a3a897a360e69885f3",
+          "notes": "Веб-поиск Groq, таблицы и пресеты моделей во встроенном ИИ-помощнике.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
