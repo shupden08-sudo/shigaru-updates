@@ -30,6 +30,16 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.4.0",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.4.0.xpi",
+          "notes": "Новые кириллические шрифты (3 пресета), панель «Настройки», аниме-оформление с матовым стеклом и печатью 蛍嫁, автозакрытие неактивных вкладок (1 час, без закреплённых и со звуком).",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
