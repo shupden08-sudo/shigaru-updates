@@ -10,6 +10,16 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.3.0",
+          "update_link": "https://raw.githubusercontent.com/shupden08-sudo/shigaru-updates/main/browser/shigaru-newtab-1.3.0.xpi",
+          "notes": "Ночное озеро в духе «Свадьбы светлячков» и лёгкая анимация воды с отражением светлячков",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
