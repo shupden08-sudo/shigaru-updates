@@ -90,6 +90,16 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.8.0",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.8.0.xpi",
+          "notes": "Меню кастомных курсоров (6 встроенных пресетов + загрузка своих .cur/.png/.svg/.ico/.webp с настройкой размера и точки клика) и применение на всех сайтах.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
