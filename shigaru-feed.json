@@ -1,5 +1,5 @@
 {
   "version": "1.3.0",
   "notes": "Ночное озеро в духе «Свадьбы светлячков» и лёгкая анимация воды с отражением светлячков",
-  "xpi": "https://raw.githubusercontent.com/shupden08-sudo/shigaru-updates/main/browser/shigaru-newtab-1.3.0.xpi"
+  "xpi": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.3.0.xpi"
 }
