@@ -165,6 +165,17 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "2.0.0",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-2.0.0.xpi",
+          "update_hash": "sha256:467204ae29749484de9c32bff692b5c931da8525c384172a3821616ac67decc2",
+          "notes": "5 новых курсоров, обои по умолчанию, свои обои и адаптивные цвета интерфейса.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
