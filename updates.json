@@ -1,0 +1,17 @@
+{
+  "addons": {
+    "shigaru-newtab@shigaru": {
+      "updates": [
+        {
+          "version": "1.2.0",
+          "update_link": "https://github.com/shupden08-sudo/shigaru-updates/releases/download/v1.2.0/shigaru-newtab.xpi",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
