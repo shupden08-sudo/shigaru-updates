@@ -60,6 +60,16 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.6.0",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.6.0.xpi",
+          "notes": "Новогодняя гирлянда (25.12–01.01 + тест-режим в настройках): разбивай лампочки курсором, а котик в новогодней шапке прибежит их чинить.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
