@@ -121,6 +121,17 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.9.2",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.9.2.xpi",
+          "update_hash": "sha256:c4280a7a8c56b38246ef4f95cd93f1e8dd9230edcebd51668cdf8bbe1e667f66",
+          "notes": "Более умный поиск аниме с несколькими кандидатами.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
