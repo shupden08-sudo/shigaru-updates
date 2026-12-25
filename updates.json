@@ -154,6 +154,17 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.9.5",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.9.5.xpi",
+          "update_hash": "sha256:f396285ea6f0a819f346c640d0053b71fa18b40df49cb6cb4dbc406fa8b162f2",
+          "notes": "Встроенный HLS-плеер AniLibria без ключа.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
