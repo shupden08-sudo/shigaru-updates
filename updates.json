@@ -176,6 +176,17 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "2.0.1",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-2.0.1.xpi",
+          "update_hash": "sha256:2d327b209b4f89879d6719d67ba52ba58687b1f3f1092385c064b4a1d2833b98",
+          "notes": "Исправление плиток быстрых ссылок и автоматическая перекраска хрома браузера.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
