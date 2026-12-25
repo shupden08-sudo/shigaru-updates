@@ -80,6 +80,16 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "1.7.1",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-1.7.1.xpi",
+          "notes": "Добавлены все 100 фирменных русских фраз для попугая (плюс 44 фразы на других языках), антиповтор на 30 кликов.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
