@@ -187,6 +187,17 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "2.1.0",
+          "update_link": "https://cdn.jsdelivr.net/gh/shupden08-sudo/shigaru-updates@main/browser/shigaru-newtab-2.1.0.xpi",
+          "update_hash": "sha256:623ed9f0ea68b29d63af30d481ea27b7aeacb39d9e8d09d16c8064755863ae19",
+          "notes": "Major performance optimization: 0 idle rAF, 2.4KB site cursor script, lazy-loaded AI/anime/HLS.",
+          "browser_specific_settings": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
